@@ -1,0 +1,19 @@
+#include<iostream>
+#include<cmath>
+using namespace std;
+
+int hcf_naive(int a, int b){
+    if(b%a==0)return a;
+    if(a%b==0)return b;
+    int _min = min(a,b);
+    while(_min>0){
+        if(a%_min==0 && b%_min ==0) return _min;
+        _min--;
+    }
+    return 0;
+}
+
+int main(){
+    cout<< hcf_naive(36, 12);
+    return 0;
+}
